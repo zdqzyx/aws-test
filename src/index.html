@@ -35,17 +35,25 @@
       background: #e95639;
       border-radius: 50%;
     }
-    h1 {
+    .greeting {
       position: absolute;
       width: 100%;
-      top: 26%;
+      top: 24%;
       transform: translateY(-50%);
       text-align: center;
-      font: 400 min(13vw, 17vh)/1 Georgia, 'Times New Roman', 'Liberation Serif', serif;
+    }
+    h1 {
+      font: 400 min(13vw, 15vh)/1 Georgia, 'Times New Roman', 'Liberation Serif', serif;
       letter-spacing: -.065em;
       margin: 0;
     }
     h1 span { color: #ef5936 }
+    #message {
+      margin: 1.5vh 0 0;
+      font-size: clamp(14px, 1.3vw, 18px);
+      line-height: 1.5;
+      letter-spacing: .02em;
+    }
     .harbour {
       position: absolute;
       bottom: 0;
@@ -66,10 +74,12 @@
     img { position: relative; width: 100%; height: 100%; display: block }
     @media (max-aspect-ratio: 6/5) {
       .harbour { width: 154%; left: -27%; height: min(60%, 80vw) }
-      h1 { font-size: 14vw; top: 31% }
+      .greeting { top: 27% }
+      h1 { font-size: 14vw }
     }
     @media (max-aspect-ratio: 3/4) {
-      h1 { font-size: 24vw; top: 33%; line-height: .95 }
+      .greeting { top: 31% }
+      h1 { font-size: min(24vw, 15vh); line-height: .95 }
       h1 em { display: block }
       .harbour { width: 170%; left: -35%; height: 47% }
       .harbour::before { width: min(28%, 27vh) }
@@ -90,7 +100,10 @@
       </div>
       <div class="clock">Sydney <time></time></div>
     </header>
-    <h1>Hello, <em>Sydney<span>.</span></em></h1>
+    <div class="greeting">
+      <h1>Hello, <em>Sydney<span>.</span></em></h1>
+      <p id="message" role="status">Sydney Harbour, Australia</p>
+    </div>
     <div class="harbour">
       <img src="harbour.svg" alt="Sunset over the Sydney Harbour Bridge and Opera House">
     </div>
@@ -108,6 +121,23 @@
     }
     showTime();
     setInterval(showTime, 1000);
+
+    async function loadGreeting() {
+      const endpoint = 'https://w6eu6hpckotqgvif2te3okhh7e0oulwo.lambda-url.ap-southeast-2.on.aws/';
+      try {
+        const response = await fetch(endpoint, {
+          credentials: 'omit', signal: AbortSignal.timeout(5000)
+        });
+        if (!response.ok) return;
+        const data = await response.json();
+        if (data.status === 'success' && typeof data.message === 'string' && data.message.trim()) {
+          document.querySelector('#message').textContent = data.message;
+        }
+      } catch {
+        // Keep the static caption when the endpoint cannot be reached.
+      }
+    }
+    loadGreeting();
   </script>
 </body>
 </html>
