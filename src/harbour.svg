@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 530" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#5ba7ae"/>
+      <stop offset="1" stop-color="#105578"/>
+    </linearGradient>
+    <pattern id="cables" width="19" height="220" patternUnits="userSpaceOnUse">
+      <path d="M1 0v220" stroke="#20495b" stroke-width="2"/>
+    </pattern>
+    <path id="gull" d="M0 0q12-3 21 7q6-14 23-16Q30-4 22 14Q12 4 0 0" fill="#143649"/>
+    <g id="tower" fill="#173e54">
+      <path d="M0 330l8-179h35l8 179z"/>
+      <path d="M9 161h33v6H9zM8 174h34v3H8z" fill="#f7bc8a"/>
+      <path d="M31 151h12l8 179H33z" fill="#102f46"/>
+    </g>
+    <g id="sail">
+      <path d="M0 0V-81L-37 0zM5-64V0h26z" fill="#fff6dc"/>
+      <path d="M-44 5h85L29 15h-60z" fill="#112f44"/>
+    </g>
+  </defs>
+
+  <g fill="#fff4da" opacity=".75">
+    <path d="M0 104h203l-32 4H0zM81 96h190l-75 3H81zM1125 56h315v6h-223zM1227 69h135l-22 3h-130z"/>
+    <path d="M522 208h165l-71 5h-91zM812 162h191l-93 5h-83z"/>
+  </g>
+  <use href="#gull" transform="translate(940 49) scale(.92)"/>
+  <use href="#gull" transform="translate(1004 31) scale(.55)"/>
+  <use href="#gull" transform="translate(994 80) scale(.42)"/>
+  <use href="#gull" transform="translate(371 20) scale(.5)"/>
+
+  <!-- Hills and the distant city -->
+  <path fill="#de8971" d="M0 280Q185 225 410 293T756 286Q840 250 971 284T1225 260L1440 249V340H0z"/>
+  <path fill="#8d8a8a" d="M0 310l235-37 127 15 46-10 65 23 66-22 112 32 88-14 64 13 40-8 56-33 165 13 195-63 181 38v84H0z"/>
+  <path fill="#476d7b" d="M0 240h46v-55h35v100h90v-22h28v20h27v-49h33v35h14v-12h27v36h52v-48h30v26h30v-60h20v-16h10v16h6v79h27v-30h36v20h58v21h38v-11h16v12h22v19h160v-19h14v-11h27v-36h25v18h22v-71h26v-11h12v11h5v38h28v-54h24v80h90v-29h70v-54h25v-43h30v28h5v87h23v-42h20v-85h31v31h23V92h33v168h18v-55h21v-37h27v-31h51v211H0z"/>
+
+  <!-- Harbour Bridge -->
+  <g fill="none" stroke="#153c51">
+    <path d="M-94 281Q235-114 564 281Z" fill="url(#cables)" stroke-width="9"/>
+    <path d="M-94 280Q235-189 564 280" stroke-width="10"/>
+    <path stroke-width="4" d="M-10 192l9-27 22-1 10-30 28 0 13-32 28 12 16-33 29 17 20-33 25 22 22-39 23 35 23-35 22 39 25-22 20 33 29-17 16 33 28-12 13 32 28 0 10 30 22 1 9 27"/>
+    <path d="M0 222h610l50 9M0 230h607l50 9" stroke-width="5"/>
+    <path d="M0 213h601l64 11M232 43V14" stroke-width="2"/>
+    <path d="M550 231v90m57-86v83m44-78v81" stroke-width="9"/>
+  </g>
+  <use href="#tower" x="498"/>
+  <path fill="#12394f" d="M0 290l36-20 87 16 59-8 50 29 38 4 121-8 71 7 53-36 80 1 23 26 54 19 17 17H0z"/>
+
+  <!-- Tiled shells and podium -->
+  <path fill="#10374d" d="M844 321l88-82 69 24 41-62 130-5 119 98 149-28v80H844z"/>
+  <g fill="#fff9e7" stroke="#e2c7aa" stroke-width="1.5">
+    <path d="M1035 291Q1093 143 1264 157Q1203 204 1188 287Z"/>
+    <path d="M950 298Q941 151 874 77Q1052 103 1120 292Z"/>
+    <path d="M1002 294Q1034 180 1143 170Q1117 221 1111 290Z"/>
+    <path d="M923 300Q898 209 810 169Q954 162 1018 300Z"/>
+    <path d="M876 303Q857 250 794 225Q891 216 947 303Z"/>
+    <path d="M1120 294Q1204 195 1352 234Q1296 247 1263 297Z"/>
+  </g>
+  <path fill="#e7ba8f" d="M874 77Q982 149 1002 277Q1011 197 1053 169Q988 98 874 77M810 169Q917 208 944 294Q926 238 944 218Q896 175 810 169M794 225Q871 251 898 302L913 265Q865 220 794 225M1143 170Q1068 214 1053 291H1111Q1118 207 1143 170M1264 157Q1166 191 1135 275L1188 287Q1207 204 1264 157M1352 234Q1242 232 1203 293H1263Q1296 248 1352 234"/>
+  <path fill="#214b5b" d="M850 314Q896 260 949 294Q972 247 1024 304Q1065 228 1117 292Q1174 230 1221 294Q1277 258 1307 301L1440 268V334H850Z"/>
+  <path fill="#edb681" d="M840 308h462v9H840zM806 320h529v7H806z"/>
+  <path fill="#102f46" d="M784 328h422l70-20 42-32 44-5 34-22 44-3v103H784z"/>
+
+  <!-- Water, sun trail and boats -->
+  <path fill="url(#water)" d="M0 341h1440v189H0z"/>
+  <path fill="#ffc485" d="M657 341h149l-43 6 22 3-112 2 31-5zM677 356h91l-29 4h-72zM699 365h103l-23 5h-99zM649 379l113-3-15 6h-91zM689 391h104l-98 6zM648 408h89l42 4-136 2zM710 429h86l-31 4h-86zM643 448h104l-45 6zM698 471l99 1-87 5z"/>
+  <path stroke="#b1d4c7" stroke-width="3" d="M45 361h183m-90 9h154m-280 40h340m36-27h92m-35 15h119m-48-46h56m-354 89h95m238 5h69m217 12h268m-187-69h222m84 23h227m-214-46h132m-422-10h80m259 95h155"/>
+  <path fill="#114b69" d="M0 449l252 3-92 6H0zM437 415l180 2-79 5zM840 404h191l-74 5H825zM1156 377h284v5h-285zM355 466l159 1-91 4zM1145 491l295-5v9z"/>
+  <use href="#sail" transform="translate(429 407) scale(.86)"/>
+  <use href="#sail" transform="translate(1055 377) scale(.42)"/>
+  <path fill="#0c405e" d="M0 496l300-7 152 5-205 7 467 6-188 10 520-9 394 3v19H0z"/>
+</svg>
